@@ -1,3 +1,4 @@
+```js
             // Handle the notification to iron.io for a job that requires facebook sharing.
             if(pending_video.get('shareToInstructions')) {
                 shareToInstructions = pending_video.get('shareToInstructions');
@@ -32,3 +33,4 @@
                     });   
                 }
             }
+```
