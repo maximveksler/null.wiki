@@ -20,9 +20,9 @@
                       "method": 'POST',
                       "headers": {
                         'Content-Type': 'application/json',
-                        ‘Authorization’: ‘OAuth ———————————————————————————‘
+                        ‘Authorization': ‘OAuth ———————————————————————————‘
                       },
-                      “url": 'https://worker-aws-us-east-1.iron.io/2/projects/101010101010011001010101010/tasks',
+                      "url": 'https://worker-aws-us-east-1.iron.io/2/projects/101010101010011001010101010/tasks',
                       body: JSON.stringify(ironio_request),
                       success: function(httpResponse) {
                         console.log(httpResponse.text);
