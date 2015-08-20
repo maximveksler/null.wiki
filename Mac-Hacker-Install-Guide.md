@@ -22,3 +22,7 @@ rbenv install 2.2.2
 brew install git
 gem install git-up
 ```
+
+# iOS 
+
+Use [Carthage](https://github.com/Carthage/Carthage/releases) for new projects. You need to ```gem install cocoapods``` for legacy code.
