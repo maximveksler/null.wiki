@@ -1,6 +1,6 @@
 > _work in process. and always will be._
 
-Follow these instructions 1, by 1. or LS!
+Follow these instructions 1, by 1. orLS!
 
 
 # Brew 
