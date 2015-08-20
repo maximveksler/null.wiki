@@ -1,3 +1,5 @@
+_work in process. and always will be. it not done. wanna contribute? awesome. wanna bitch? not today._
+
 Follow these instructions 1, by 1. S
 
 
