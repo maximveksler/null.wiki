@@ -20,7 +20,6 @@ rbenv install 2.2.2
 # Git
 ```
 brew install git
-gem install git-up
 ```
 
 # iOS 
